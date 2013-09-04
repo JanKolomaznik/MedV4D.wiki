@@ -1,3 +1,5 @@
+MedV4 is linked with static runtime - make sure other libraries are also compiled with static runtime (DCMTK, GLEW).
+
 Cg Toolkit:
 
 * [download installer](https://developer.nvidia.com/cg-toolkit-download)
