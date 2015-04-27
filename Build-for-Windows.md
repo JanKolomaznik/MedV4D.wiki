@@ -15,6 +15,9 @@ GLEW:
 QT5:
 
 * [download installer or sources](http://qt-project.org/downloads) - you need to download/build version with OpenGL (not with ANGLE which is default)
+
+BOOST:
+
 * unzip
 * execute bootstrap.bat
 * From boost root directory execute these commands which build and install 32 and 64 bit version of boost libraries:
